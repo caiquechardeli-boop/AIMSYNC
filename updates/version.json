@@ -1,0 +1,17 @@
+{
+  "downloadUrl": "AIMSYNC-v1.4.0-Windows.zip",
+  "fileName": "AIMSYNC-v1.4.0-Windows.zip",
+  "notes": [
+    "MOTOR DE EMULAÇÃO (NOVO): opção 6) Ativar emulação — mouse e teclado viram o controle virtual Xbox 360 de verdade: captura pelo Interception (oblitum, oficial) e envia pelo ViGEmBus (nefarius, oficial), com perfis, sensibilidade, DPI, deadzone e curva de resposta (profiles.json). Mouse vira a mira, WASD vira o analógico esquerdo, cliques viram os gatilhos, Espaço vira A, R vira X, Q vira Y, E vira B. F1 ou ESC para parar e devolver o teclado/mouse ao normal.",
+    "Só emula com os 2 drivers instalados — se faltar algum, o app avisa para rodar a opção 2 primeiro e reiniciar o PC. Use apenas em jogos que permitem esse tipo de ferramenta (anti-cheats podem sinalizar Interception e ViGEmBus).",
+    "Perfis: opção 7) Perfis de emulação lista e troca o perfil ativo (padrão: FPS precisão — Sens X 1.40 / Y 1.30, DPI 800, Deadzone 3%, curva precision). O arquivo profiles.json fica ao lado do exe e pode ser editado.",
+    "Mantidos: tema preto e dourado (Charsul Motos); detecção do Interception por UpperFilters; se já está instalado, só confirma 'já instalado e funcionando'; instalação por linha de comando install-interception.exe /install; atualização com 1 clique na opção 5 (digite S)."
+  ],
+  "releaseDate": "2026-12-04",
+  "sha256": "998f4a22f383252ffee26620aeb0828970037c239ee593edc44ffc34bf8df3c7",
+  "sha256Of": "AIMSYNC.exe (o exe novo dentro do zip)",
+  "source": "A partir da v2.1.1 o zip vai para o GitHub Releases (autorizado pelo Caique) e o app consulta o manifesto remoto em raw.githubusercontent.com. O exe procura o zip na pasta do AIMSYNC primeiro e só depois tenta a URL do manifesto. Sem internet ou sem repo, continua valendo: coloque o zip novo na pasta do AIMSYNC e clique em Atualizar na opção 5 — o atualizador troca os arquivos e reabre o app sozinho.",
+  "version": "1.4.0",
+  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version.json",
+  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases"
+}
