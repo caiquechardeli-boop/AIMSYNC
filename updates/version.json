@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.4.0/AIMSYNC-v2.4.0-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.4.0-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.0/AIMSYNC-v2.5.0-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.5.0-GUI-Windows.zip",
  "notes": [
+  "MOTOR v1.6.0 (zip v2.5.0): mesmo motor da v2.4.0, reempacotado com a GUI v2.5.0 (contas + licenças + PIX).",
   "MOTOR v1.6.0 — POLLING ATÉ 8000 Hz (adendo polling): ValidarPollingRateHz aceita 125..8000 Hz, TickIntervalMs = 1000/Hz, taxa medida de verdade em virtual-state.json (bloco \"polling\") e no log do motor; hot-reload de polling ao vivo. A GUI sincroniza com o polling real do mouse (USB, SetupAPI) nos modos Automático/Manual.",
   "MOTOR v1.6.0 — RESPOSTA IMEDIATA (build corrigido): o estado virtual (logs\\virtual-state.json) agora é gravado a cada ~25 ms (antes ~50 ms) e a GUI relê por push (watcher) + poll de 50 ms — o botão do controle no Painel acende sem atraso perceptível ao apertar a tecla. Rebuild da v2.4.0 (atualização da GUI): mesmo motor v1.6.0, reconstruído junto com a GUI — o SHA-256 do exe foi atualizado para este build.",
   "MOTOR v1.6.0 — REMAPEAMENTO (adendo 2): o mapeamento NÃO é mais fixo — vem do perfil ativo (profiles.json, campo \"mapping\"): cada ação pode ser uma tecla, um botão do mouse ou um combo de teclas; sem mapping no perfil, vale o mapeamento padrão (comportamento exato da v2.2.0). Analógicos configuráveis (leftStickIntensity/Speed, rightStickInvertX/Y, rightStickAccel/Smoothing/Speed), polling rate (1000 Hz), controle de recuo, hot-reload de perfil ao vivo.",
@@ -17,9 +18,9 @@
  "releaseDate": "2026-12-06",
  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version.json",
- "sha256": "520b0f13970c96b0d0026fe3e088980a3449240323947ad2de9ef54c27bb1dc8",
+ "sha256": "ed25a72af36bb548999e29e18563fec7863231958d43361652b8e223fab37cd2",
  "sha256Of": "AIMSYNC.exe (o exe novo dentro do zip)",
- "sha256Zip": "85acb442f64f63906a746ffc6f955263ef78489db5aba114606af0c48b68b1f6",
+ "sha256Zip": "288323db776e344227f4f6cdd924d9d3e18bdbf6dc9991f4f26057bc7ffb6336",
  "source": "A partir da v2.1.1 o zip vai para o GitHub Releases (autorizado pelo Caique) e o app consulta o manifesto remoto em raw.githubusercontent.com. O exe procura o zip na pasta do AIMSYNC primeiro e só depois tenta a URL do manifesto. Sem internet ou sem repo, continua valendo: coloque o zip novo na pasta do AIMSYNC e clique em Atualizar na opção 5 — o atualizador troca os arquivos e reabre o app sozinho.",
  "version": "1.6.0"
 }

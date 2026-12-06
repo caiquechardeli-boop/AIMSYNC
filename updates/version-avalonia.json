@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.4.0/AIMSYNC-v2.4.0-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.4.0-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.0/AIMSYNC-v2.5.0-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.5.0-GUI-Windows.zip",
  "notes": [
+  "PARTE 2 — CONTAS + LICENÇAS + PIX (v2.5.0): crie sua conta no app (nome, e-mail e senha) ou conecte com o Google (Gmail); licença automática sem chave — mensal R$ 34,90, vitalício R$ 199,90, 24h grátis por máquina, 1 máquina por vez com reset no app (3x/mês); pagamento PIX com QR Code + copia e cola e campo de cupom no cartão PAGAMENTO da tela Conta; painel admin web com keys sem limite; Mapeamento grande e centralizado; ajuda no app; blindagem anti-crack (ofuscação, anti-tamper, pinning, DPAPI, token de 15 min). Sem servidor configurado o app abre em modo local e a emulação continua liberada.",
   "POLLING RATE ATÉ 8000 Hz COM SINCRONIZAÇÃO COM O MOUSE (v2.4.0): seletor no Painel com 125/250/500/1000/2000/4000/8000 Hz; modo Automático (padrão) lê o polling rate real do mouse via USB e ajusta sozinho quando você muda o Hz no mouse, e modo Manual fixa o valor escolhido; botão \"Sincronizar com o mouse\" aplica na hora; o Diagnóstico mostra a taxa medida de verdade (nunca inventa o número). Se não detectar o mouse, fica no padrão 1000 Hz.",
   "REDESIGN VISUAL + CORREÇÃO DO MAPEAMENTO (v2.4.0, build corrigido, mesmo número de versão): o app agora tem a cara da prévia — logo escudo com \"A\" dourado + AIMSYNC em fonte Orbitron; abas em pílulas douradas (6 na barra: Painel, Mapeamento, Curva de Sensibilidade, Diagnóstico, Macros, Drivers); Perfis, Configurações e Conta viraram ícones no topo (ao lado do Discord e da bandeira); controle DOURADO (analógicos, D-pad e botões A/B/X/Y dourados, na foto sem fundo); Painel com o controle grande e centralizado; Mapeamento LIMPO — a função de cada botão aparece SÓ no hover (tooltip flutuante com função + tecla), sem rótulos nem setinhas; resposta IMEDIATA do controle (o botão acende na hora ao apertar a tecla — leitura do estado virtual a cada 50 ms + push por watcher, motor grava a cada 25 ms). Botão do Discord no topo; idiomas PT/EN/ES; multi-tecla (OU); toque vs segurar (250 ms, sem duplo disparo); Conta com plano Vitalício sem nada de pagamento/PIX.",
   "REMAPEAMENTO TOTAL (v2.4.0): aba Mapeamento — qualquer tecla, botão do mouse ou combo vira qualquer botão do controle virtual Xbox; analógicos configuráveis (WASD 8 direções, mouse com sens/curva/deadzone/inversão/suavização). O mapeamento vive no profiles.json (campo \"mapping\") e o motor v1.6.0 lê o mesmo arquivo.",
@@ -19,8 +20,8 @@
  "releaseDate": "2026-12-06",
  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version-avalonia.json",
- "sha256": "9356833866b218cc141d51fc9cf11cae832b09f23e7f37114d5b83098ca81ac1",
+ "sha256": "392a495909aaa325e374f0df20291e0409484c33ed4b052269dd1aa2b841ef80",
  "sha256Of": "AIMSYNC-GUI.exe",
- "sha256Zip": "85acb442f64f63906a746ffc6f955263ef78489db5aba114606af0c48b68b1f6",
- "version": "2.4.0"
+ "sha256Zip": "288323db776e344227f4f6cdd924d9d3e18bdbf6dc9991f4f26057bc7ffb6336",
+ "version": "2.5.0"
 }
