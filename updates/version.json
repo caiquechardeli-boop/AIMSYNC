@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.1/AIMSYNC-v2.5.1-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.5.1-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.2/AIMSYNC-v2.5.2-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.5.2-GUI-Windows.zip",
  "notes": [
+  "REEMPACOTADO COM A GUI v2.5.2 (build 18, 2026-12-08): o motor continua v1.6.3, sem mudança de código (SHA 7e1429e0…); o pacote agora traz a GUI 2.5.2 (SHA 23bfd625…) — verificação automática de atualização ao abrir o app, silenciosa, só avisa se houver versão mais nova. Quem tem a 2.5.1 recebe a oferta da 2.5.2 automaticamente ao abrir o app.",
   "MOTOR v1.6.3 (build 16, 2026-12-08): o mapeamento padrão do motor foi atualizado para o layout Padrão do Xbox em Warzone / Modern Warfare 4 (o mesmo da GUI: A=Espaço, B=C ou Left Ctrl, X=R, Y=F, LB=Q, RB=E, LT=Mouse dir., RT=Mouse esq., D-pad ↑=Tab, ←=B, →=X, ↓=3, L3=Shift esq., R3=V, View=M, Menu sem atribuição, analógico esquerdo = W/S/A/D); self-test S1–S20 PASS, incluindo o novo S20-padrao-mw4. Versão do app continua 2.5.1; o motor subiu para 1.6.3 por exigência de versionamento (nunca o mesmo número com hash diferente). Zip e instalador reempacotados com o build 16 (GUI eabf8c12…, console 7e1429e0…).",
   "MOTOR v1.6.2 (build 15, 2026-12-07): novo trigger de roda do mouse — {\"kind\":\"wheel\",\"direction\":\"up|down\"} no mapping (o Y padrão agora é Scroll Down); o pulso fixo de D-pad por roda só acontece quando NENHUMA entrada do mapping usa a roda (antes era sempre); sem entrada de roda, o comportamento antigo continua (roda = pulso D-pad Cima/Baixo de 120 ms). Versão do app continua 2.5.1; o motor subiu para 1.6.2 por exigência de versionamento (nunca o mesmo número com hash diferente). Zip e instalador reempacotados com o build 15 (GUI 314a7382…, console aced960e…).",
   "MOTOR v1.6.1 (reempacotado 2026-12-07 com a GUI build 14): o console é o MESMO do build 10 (SHA 0e089024…, sem nenhuma mudança de código) — só o zip/instalador mudou (GUI nova com o Painel Dashboard 2x2). Versão continua 2.5.1 / motor 1.6.1.",
@@ -21,12 +22,12 @@
   "Perfis: opção 7) Perfis de emulação lista e troca o perfil ativo (padrão: FPS precisão — Sens X 1.40 / Y 1.30, DPI 800, Deadzone 3%, curva precision). O arquivo profiles.json fica ao lado do exe e pode ser editado.",
   "Mantidos: tema preto e dourado (Charsul Motos); detecção do Interception por UpperFilters; se já está instalado, só confirma 'já instalado e funcionando'; instalação por linha de comando install-interception.exe /install; atualização com 1 clique na opção 5 (digite S)."
  ],
- "releaseDate": "2026-12-07",
+ "releaseDate": "2026-12-08",
  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version.json",
  "sha256": "7e1429e06ddd078bb2c4571a31aa7d358b8326bffb17fd9baede8b0c4eda58f5",
  "sha256Of": "AIMSYNC.exe (o exe novo dentro do zip)",
- "sha256Zip": "49f8f861f37a4dc60143ca18ba6726005faa504f56a0b182d22a779fe3d0a353",
+ "sha256Zip": "720238fc00517fdbd6e5236f7565cf536c31b6e544a8bafeffb31999d8770d4e",
  "source": "A partir da v2.1.1 o zip vai para o GitHub Releases (autorizado pelo Caique) e o app consulta o manifesto remoto em raw.githubusercontent.com. O exe procura o zip na pasta do AIMSYNC primeiro e só depois tenta a URL do manifesto. Sem internet ou sem repo, continua valendo: coloque o zip novo na pasta do AIMSYNC e clique em Atualizar na opção 5 — o atualizador troca os arquivos e reabre o app sozinho.",
  "version": "1.6.3"
 }
