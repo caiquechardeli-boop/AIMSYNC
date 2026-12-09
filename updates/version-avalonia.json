@@ -1,7 +1,7 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.4/AIMSYNC-v2.5.4-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.5.4-GUI-Windows.zip",
- "notes": [
+ "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.5/AIMSYNC-v2.5.5-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.5.5-GUI-Windows.zip",
+ "notes": ["QR CODE PIX + COPIA-E-COLA DO SYNC PAY (build 21, 2026-12-09, versão 2.5.5): ao clicar em Gerar PIX na Conta, o app agora mostra o QR Code do PIX direto na tela, com o código copia-e-cola logo abaixo e o botão Copiar — é só apontar a câmera do celular ou colar o código no app do banco, sem abrir link nenhum. A WyviPay foi removida do AIMSYNC: o Sync Pay é o único gateway de pagamento (gera o QR Code e o copia-e-cola sem pedir CPF — só nome e e-mail). O motor continua v1.6.3 (sem mudança). Quem tem a 2.5.4 recebe a oferta da 2.5.5 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.5 > 2.5.4).",
   "LUZ DE STATUS + BOTÃO SÓ NO MACROS + TRAVA DE LICENÇA + HIDHIDE NO INSTALADOR (build 20, 2026-12-08, versão 2.5.4): luz de status no cabeçalho, do lado do chip 'Drivers faltando' — bolinha verde + 'LIGADO' quando a emulação está rodando, vermelha + 'DESLIGADO' quando parada, sempre no mesmo lugar (nada se desloca). O botão de ligar/desligar a emulação agora fica SÓ na aba Macros — card 'EMULAÇÃO' no topo (tecla de ligar/desligar + 'Alterar tecla') e botão 'Ativar emulação' na barra inferior; o Painel não tem mais botão. Trava de licença: ao abrir sem conta com licença válida, o app mostra SÓ a tela de login/Conta — as abas e funções só aparecem depois de conectar uma conta com licença válida (trial de 1 dia ou plano pago). Instalador com 3 caixinhas separadas, todas marcadas por padrão — ViGEmBus 1.22.0 (controle virtual), Interception 1.0.1 (captura do teclado/mouse) e HidHide 1.5.230 (esconde o controle físico para o jogo enxergar SÓ o virtual, sem entrada duplicada quando já tem controle plugado); desmarcar pula aquele item. A aba Drivers ganhou o botão 'Instalar HidHide'. O motor continua v1.6.3 (sem mudança). Quem tem a 2.5.3 recebe a oferta da 2.5.4 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.4 > 2.5.3).",
   "LINK DO DISCORD ATUALIZADO (build 19, 2026-12-08, versão 2.5.3): o botão do Discord no topo do app agora abre o servidor oficial do AIMSYNC (https://discord.gg/Apx4ujkWTV). O motor continua v1.6.3 (sem mudança). Quem tem a 2.5.2 recebe a oferta da 2.5.3 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.3 > 2.5.2).",
   "VERIFICAÇÃO AUTOMÁTICA DE ATUALIZAÇÃO AO ABRIR (build 18, 2026-12-08, versão 2.5.2): o app agora verifica se há atualização sozinho ao abrir — em segundo plano, sem travar a abertura e sem nenhum aviso quando não há nada novo, sem internet ou com erro. Só aparece o diálogo 'Atualização disponível' quando existe versão mais nova (GUI ou motor); nada é baixado nem instalado sem você confirmar no diálogo. Dá para desligar em Configurações ('Verificar atualização ao abrir o app', ligado por padrão) — com ele desligado, a verificação volta a ser só pelo botão 'Atualizar'. O motor continua v1.6.3 (sem mudança). Quem tem a 2.5.1 recebe a oferta da 2.5.2 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.2 > 2.5.1).",
@@ -32,11 +32,11 @@
   "Ícone próprio (preto e dourado) no AIMSYNC-GUI.exe e no AIMSYNC.exe — aparece no Explorer, no atalho e na barra de tarefas; a janela também mostra o ícone na barra de título.",
   "Detecção do Interception por teste funcional (interception_create_context) e instalação direta via cmd.exe com reboot — veja o README."
  ],
- "releaseDate": "2026-12-08",
+ "releaseDate": "2026-12-09",
  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version-avalonia.json",
- "sha256": "a95359da541847e39d2982d55b954749b2855dbc2ae17fc19883f0ca0058eefb",
+ "sha256": "65b97f8754e6de7757fe470275b2c49db6295f77144b5cac02980a405ed73be9",
  "sha256Of": "AIMSYNC-GUI.exe",
- "sha256Zip": "9b6f0bee7863670d7c0e6c4e75cdf6f1823a0636f0efa1e055347d80933c004d",
- "version": "2.5.4"
+ "sha256Zip": "d1ebbd19573c6c0524b9b87f6aa7ff01c77aef03c257576a00d2f86ffcb4d74b",
+ "version": "2.5.5"
 }
