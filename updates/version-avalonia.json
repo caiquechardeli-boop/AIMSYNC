@@ -1,7 +1,8 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.6/AIMSYNC-v2.5.6-GUI-Windows.zip",
- "fileName": "AIMSYNC-v2.5.6-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.5.7/AIMSYNC-v2.5.7-GUI-Windows.zip",
+ "fileName": "AIMSYNC-v2.5.7-GUI-Windows.zip",
  "notes": [
+  "ATUALIZAÇÃO AUTOMÁTICA E SILENCIOSA, SEM DIÁLOGO (build 23, 2026-12-10, versão 2.5.7): não há mais diálogo 'Atualização disponível' — quando há versão nova (GUI ou motor), o app baixa o pacote, verifica o SHA-256 e se atualiza sozinho, sem perguntar, fechando e reabrindo já atualizado. Se a emulação estiver ligada quando a atualização for detectada, o app ADIA a atualização e só aplica quando a emulação parar (ou na próxima abertura, com a emulação desligada) — o adiamento fica registrado no LOG e em logs\\update-check.log; a sessão de jogo nunca é interrompida. A verificação ao abrir continua existindo e respeita a caixa em Configurações ('Verificar atualização ao abrir o app', ligada por padrão) — desligada, não verifica nada. O botão 'Atualizar' em Configurações continua existindo e, ao achar versão nova, também atualiza silenciosamente. O motor subiu para v1.6.5 (a opção 5 do console também aplica a atualização sozinha, sem pedir confirmação). Quem tem a 2.5.6 recebe a oferta da 2.5.7 ao abrir o app — o diálogo da 2.5.6 ainda aparece dessa vez, porque quem mostra o diálogo é a versão antiga; a partir da 2.5.7 não há mais diálogo nenhum.",
   "CORREÇÃO DO ATALHO ÚNICO DE LIGAR/DESLIGAR + PARADA CONFIÁVEL (build 22, 2026-12-10, versão 2.5.6): a tecla de ligar/desligar que você escolhe (INSERT por padrão — vale qualquer tecla: letra, número, Espaço — ou botão do mouse) agora é o ÚNICO atalho: aperte 1 vez para ligar a emulação por completo, aperte de novo para desligar por completo (o motor encerra de verdade, sem ficar em standby invisível). A GUI ouve a tecla mesmo com o motor desligado, então ligar funciona com o jogo em primeiro plano. F1 e ESC não param mais a emulação no fluxo do app. O botão 'Desligar emulação' em Macros também ficou confiável: se o motor não encerrar, o app avisa em vez de fingir que desligou, e a luz só volta a DESLIGADO quando o motor morre de verdade. O motor subiu para v1.6.4. Quem tem a 2.5.5 recebe a oferta da 2.5.6 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.6 > 2.5.5).",
   "BAIXAR JÁ INSTALA OS DRIVERS + DIÁLOGO DE ATUALIZAÇÃO SEM NOTAS (build 22, 2026-12-10, versão 2.5.6): o botão 'Baixar drivers' na aba Drivers agora se chama 'Baixar e instalar drivers' — ao clicar, o app baixa os drivers oficiais e já instala o ViGEmBus e o Interception sozinho, sem precisar clicar em 'Instalar drivers' depois nem seguir tutorial. O HidHide continua separado e opcional, no próprio botão dele. O diálogo 'Atualização disponível' não mostra mais as notas de atualização (o texto cobria o monitor inteiro) — ele continua avisando a versão nova e perguntando se você quer atualizar agora. O motor subiu para v1.6.4 (correção do atalho único — veja a nota acima). Quem tem a 2.5.5 recebe a oferta da 2.5.6 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.6 > 2.5.5).",
   "QR CODE PIX + COPIA-E-COLA DO SYNC PAY (build 21, 2026-12-09, versão 2.5.5): ao clicar em Gerar PIX na Conta, o app agora mostra o QR Code do PIX direto na tela, com o código copia-e-cola logo abaixo e o botão Copiar — é só apontar a câmera do celular ou colar o código no app do banco, sem abrir link nenhum. A WyviPay foi removida do AIMSYNC: o Sync Pay é o único gateway de pagamento (gera o QR Code e o copia-e-cola sem pedir CPF — só nome e e-mail). O motor continua v1.6.3 (sem mudança). Quem tem a 2.5.4 recebe a oferta da 2.5.5 automaticamente ao abrir o app — o atualizador compara o número da versão (2.5.5 > 2.5.4).",
@@ -38,8 +39,8 @@
  "releaseDate": "2026-12-10",
  "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
  "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version-avalonia.json",
- "sha256": "484da15d5cd8e0bc4254382df95696c9ffee621a29e38f5f50f17e4ff84374f6",
+ "sha256": "8b66f33f0a07e4efe3be2dc1e81dc6b5d3a32803a71a5280d649063200fe52f5",
  "sha256Of": "AIMSYNC-GUI.exe",
- "sha256Zip": "c38611783547efea3549da30b5dd01763d69700942b4221215716945ad50909b",
- "version": "2.5.6"
+ "sha256Zip": "d51f3faf0d871e0d6d17e719ebd1aab127d99b3bac231ee9634f1aeec975bef8",
+ "version": "2.5.7"
 }
