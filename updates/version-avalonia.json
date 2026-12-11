@@ -1,5 +1,5 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.6.0/AIMSYNC-v2.6.0-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.0/AIMSYNC-v2.6.0-GUI-Windows.zip",
  "fileName": "AIMSYNC-v2.6.0-GUI-Windows.zip",
  "notes": [
   "UMA TELA SÓ, SEM ROLAGEM (build 26, 2026-12-11, versão 2.6.0): o app inteiro agora cabe em uma tela só (1280x720) — nenhuma aba rola para baixo. Painel, Remapear, Macros, Perfis e Configurações foram compactados; os detalhes grandes abrem por cima, na engrenagem de cada cartão, no padrão liga/desliga + engrenagem. A duplicação acabou: a lista antiga de macros que ficava embaixo dos cartões saiu (a Macro YY e as outras aparecem uma vez só, nos cartões) e as macros que não estão nos cartões ficam em 'Outras Macros', com setinhas de página. O botão 'Ativar emulação' fica sempre visível na barra inferior de Macros. A tela Conta logada também cabe sem rolar (conta de um lado, pagamento e comparação do outro) e 'Alterar senha' abre por cima, igual aos outros modais; os modais Detalhes e Analógicos do Remapear também cabem inteiros na tela. A macro Rapid Fire foi removida do app (interface e motor) — se o seu macros.json tiver uma entrada antiga dela, ela é ignorada na leitura, sem apagar o seu arquivo. O Aim Buffed agora vem LIGADO e bem mais forte por padrão (amplitude 0,25 e frequência 2,0 Hz — perto do máximo) para grudar a mira; dá para ajustar ou desligar no cartão Aim Booster em Macros, e o aviso de uso por conta e risco continua no LOG. Perfis que você já tem não são sobrescritos — o padrão novo vale para os perfis de fábrica/novos. O motor subiu para v1.6.7. Quem tem a 2.5.9 recebe a oferta da 2.6.0 automaticamente ao abrir o app — a atualização continua automática e silenciosa, sem diálogo e nunca no meio da emulação.",
@@ -40,8 +40,8 @@
   "Detecção do Interception por teste funcional (interception_create_context) e instalação direta via cmd.exe com reboot — veja o README."
  ],
  "releaseDate": "2026-12-11",
- "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
- "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version-avalonia.json",
+ "releaseUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases",
+ "remoteManifestUrl": "https://raw.githubusercontent.com/AIMSYNCEMULADOR/AIMSYNC/main/updates/version-avalonia.json",
  "sha256": "27e2fae1442830f0c83d6e1537e1f05291473641b58d00da662ff27bc46dfa06",
  "sha256Of": "AIMSYNC-GUI.exe",
  "sha256Zip": "9b00dc5f88946a09c7554b32d7bfb954fd2049c3570d5bef427f45c5291938c5",

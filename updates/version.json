@@ -1,5 +1,5 @@
 {
- "downloadUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases/download/v2.6.0/AIMSYNC-v2.6.0-GUI-Windows.zip",
+ "downloadUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases/download/v2.6.0/AIMSYNC-v2.6.0-GUI-Windows.zip",
  "fileName": "AIMSYNC-v2.6.0-GUI-Windows.zip",
  "notes": [
   "MOTOR v1.6.7 (build 26, 2026-12-11): a macro Rapid Fire foi removida do motor — ele não executa mais esse tipo de macro. Migração: se o macros.json instalado tiver uma entrada antiga desse tipo (mesmo ativa), ela é ignorada na leitura, sem apagar nem alterar o arquivo do cliente e sem quebrar o app; o autoteste ganhou os casos S24/S25 provando isso (26/26 PASS). O Aim Buffed agora vem ligado e bem mais forte por padrão nos perfis de fábrica (amplitude 0,25, frequência 2,0 Hz), com o aviso de uso por conta e risco no LOG ao iniciar a emulação; perfis existentes do cliente não são sobrescritos. O pacote traz a GUI v2.6.0 (layout de uma tela só, sem rolagem e sem duplicação). Versão do app 2.6.0; o motor subiu para 1.6.7 por exigência de versionamento (nunca o mesmo número com hash diferente). Quem tem a 2.5.9 recebe a oferta da 2.6.0 automaticamente ao abrir o app.",
@@ -29,8 +29,8 @@
   "Mantidos: tema preto e dourado (Charsul Motos); detecção do Interception por UpperFilters; se já está instalado, só confirma 'já instalado e funcionando'; instalação por linha de comando install-interception.exe /install; atualização automática e silenciosa na opção 5 (sem confirmação)."
  ],
  "releaseDate": "2026-12-11",
- "releaseUrl": "https://github.com/caiquechardeli-boop/AIMSYNC/releases",
- "remoteManifestUrl": "https://raw.githubusercontent.com/caiquechardeli-boop/AIMSYNC/main/updates/version.json",
+ "releaseUrl": "https://github.com/AIMSYNCEMULADOR/AIMSYNC/releases",
+ "remoteManifestUrl": "https://raw.githubusercontent.com/AIMSYNCEMULADOR/AIMSYNC/main/updates/version.json",
  "sha256": "d8db05f23a3d60789fbf6f1e1b84f4b94ba4d119bcdecaa021b4e249249d4663",
  "sha256Of": "AIMSYNC.exe (o exe novo dentro do zip)",
  "sha256Zip": "9b00dc5f88946a09c7554b32d7bfb954fd2049c3570d5bef427f45c5291938c5",
